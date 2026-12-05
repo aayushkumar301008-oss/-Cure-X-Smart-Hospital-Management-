@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>CureX | Hospital Management</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<div class="brand"><div class="brand-mark">✚</div><div><b>CureX</b><small>HOSPITAL MANAGEMENT</small></div></div>
+<div class="side-caption">WORKSPACE</div><nav id="nav"></nav>
+<div class="sidebar-bottom"><div class="demo-chip"><span class="pulse"></span> DEMO ENVIRONMENT</div><div class="side-user"><div class="avatar" id="sideAvatar">CX</div><div><b id="sideName">Demo User</b><small id="sideRole">Portal</small></div></div><button class="logout" id="logout">↪ Sign out</button></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="menu-btn" id="menuBtn">☰</button><div class="crumb"><span>CureX</span><b>/</b><strong id="pageCrumb">Overview</strong></div><div class="topright"><button class="appearance-btn" id="appearanceBtn" type="button" aria-label="Change interface theme" title="Change interface theme">◐ <span>Theme</span></button><span class="live"><i></i> Demo data active</span><div class="avatar small" id="topAvatar">CX</div></div></header>
+<section class="content" id="content"></section>
+<footer>© CureX · Hospital Management · Educational prototype using synthetic demo data</footer>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<div class="login-screen" id="loginScreen"><div class="login-brand"><div class="brand"><div class="brand-mark">✚</div><div><b>CureX</b><small>HOSPITAL MANAGEMENT</small></div></div><div class="eyebrow">SMARTER WORKFLOWS · CONNECTED CARE</div><h1>Healthcare,<br><em>in brighter focus.</em></h1><p>CureX is a role-based healthcare coordination and hospital management interface. Separate workspaces for patients, doctors, departments, staff and administrators.</p><div class="login-ornaments"><span>✦ Patient-first booking</span><span>✦ Department operations</span><span>✦ Admin control center</span><span>✦ Clinical workflows</span></div></div><div class="login-card"><div class="eyebrow">SECURE DEMO ACCESS</div><h2>Welcome to CureX</h2><p>Sign in to your dedicated role workspace.</p><div class="field"><label>Email address</label><input id="loginEmail" type="email" value="patient@curex.demo" placeholder="name@curex.demo"></div><div class="field"><label>Password</label><input id="loginPassword" type="password" value="patient123" placeholder="Demo password"></div><div id="loginError" class="note hidden"></div><button class="btn primary" id="loginBtn">Sign in to workspace →</button><details class="demo-accounts"><summary>View demo credentials</summary><div class="account">Patient · patient@curex.demo / patient123</div><div class="account">Doctor · doctor@curex.demo / doctor123<br>Doctor (Arjun) · arjun.doctor@curex.demo / arjun123<br>Other doctor profiles are switchable after signing in</div><div class="account">Staff · staff@curex.demo / staff123<br>Staff (Karan) · karan.staff@curex.demo / karan123<br>Other staff profiles are switchable in the Staff workspace</div><div class="account">Department · department@curex.demo / dept123</div><div class="account">Admin · admin@curex.demo / admin123</div></details><div class="note">Educational demo using synthetic data only. Not for real medical use.</div></div></div><script src="app.js"></script></body></html>
